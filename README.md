@@ -1,12 +1,12 @@
 # konfigurator-win
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Wersja-1.1.0-blue.svg?style=for-the-badge" alt="Wersja">
-  <img src="https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blueviolet?style=for-the-badge&logo=powershell" alt="PowerShell">
-  <img src="https://img.shields.io/badge/System-Windows%2010%20%7C%2011-0078D6?style=for-the-badge&logo=windows" alt="Platforma">
-  <img src="https://img.shields.io/badge/Interfejs-CLI%20%2B%20GUI%20%2B%20Bash-orange?style=for-the-badge" alt="Interfejs">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencja-MIT-green.svg?style=for-the-badge" alt="Licencja"></a>
-  <a href="https://github.com/xBestia2004/konfigurator-win/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/xBestia2004/konfigurator-win/ci.yml?branch=main&style=for-the-badge&label=CI" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Wersja-1.1.0-blue.svg?style=flat-square" alt="Wersja">
+  <img src="https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blueviolet?style=flat-square&logo=powershell" alt="PowerShell">
+  <img src="https://img.shields.io/badge/System-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows" alt="Platforma">
+  <img src="https://img.shields.io/badge/Interfejs-CLI%20%2B%20GUI%20%2B%20Bash-orange?style=flat-square" alt="Interfejs">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licencja-MIT-green.svg?style=flat-square" alt="Licencja"></a>
+  <a href="https://github.com/xBestia2004/konfigurator-win/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/xBestia2004/konfigurator-win/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
 </p>
 
 <p align="center">
